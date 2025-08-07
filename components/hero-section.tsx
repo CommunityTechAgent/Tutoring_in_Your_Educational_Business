@@ -1,0 +1,54 @@
+'use client'
+
+import { useState, useEffect } from 'react'
+import { ChevronDown, Sparkles, Target, Users } from 'lucide-react'
+
+export default function HeroSection() {
+  const [isVisible, setIsVisible] = useState(false)
+
+  useEffect(() => {
+    setIsVisible(true)
+  }, [])
+
+  return (
+    <section className="min-h-screen flex flex-col justify-center items-center px-4 relative">
+      <div className={`text-center max-w-4xl transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+        {/* Main title with gradient */}
+        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-[#00FFD1] to-[#FFB400] bg-clip-text text-transparent leading-tight">
+          EduMentor Pro
+        </h1>
+        
+        <p className="text-xl md:text-2xl text-[#B3B3B3] mb-8 leading-relaxed">
+          Revolutionizing education through personalized tutoring,
+          <br />
+          <span className="text-[#00FFD1]">interactive learning</span>, and 
+          <span className="text-[#FFB400]"> measurable progress</span>
+        </p>
+
+        {/* Stats cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          {[
+            { icon: Target, label: '95% Success Rate', value: '500+', color: '#00FFD1' },
+            { icon: Users, label: 'Active Students', value: '200+', color: '#FFB400' },
+            { icon: Sparkles, label: 'Learning Hours', value: '1,000+', color: '#00FFD1' }
+          ].map((stat, index) => (
+            <div 
+              key={index}
+              className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:border-[#00FFD1]/50"
+            >
+              <stat.icon className="w-8 h-8 mx-auto mb-3" style={{ color: stat.color }} />
+              <div className="text-2xl font-bold text-white mb-1">{stat.value}</div>
+              <div className="text-sm text-[#B3B3B3]">{stat.label}</div>
+            </div>
+          ))}
+        </div>
+
+        {/* CTA */}
+        <div className="text-[#B3B3B3] mb-8">
+          <p className="mb-4">Explore our interactive platform features below</p>
+          <ChevronDown className="w-6 h-6 mx-auto animate-bounce text-[#00FFD1]" />
+        </div>
+      </div>
+    </section>
+  )
+}
