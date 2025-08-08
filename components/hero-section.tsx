@@ -17,13 +17,13 @@ export default function HeroSection() {
         {/* Logo */}
         <div className="mb-8 relative group">
           <div className="absolute inset-0 bg-gradient-to-r from-[#00FFD1]/20 to-[#FFB400]/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-          <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:border-[#00FFD1]/50 transition-all duration-300">
+          <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:border-[#00FFD1]/50 transition-all duration-300">
             <Image
               src="/images/gls-logo.png"
               alt="GLS Ghisley Educational Services"
-              width={600}
-              height={200}
-              className="w-full h-auto max-w-2xl mx-auto filter brightness-110 contrast-110"
+              width={300}
+              height={100}
+              className="w-full h-auto max-w-lg mx-auto filter brightness-110 contrast-110"
               priority
             />
           </div>
