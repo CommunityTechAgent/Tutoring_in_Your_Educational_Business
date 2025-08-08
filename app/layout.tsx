@@ -5,12 +5,12 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'EduMentor Pro - Interactive Tutoring Platform PRD',
-  description: 'Explore our comprehensive tutoring and educational services platform through an immersive, interactive experience.',
-  keywords: 'tutoring, education, learning, interactive, personalized learning, AI tutoring',
-  authors: [{ name: 'EduMentor Pro Team' }],
+  title: 'GLS Ghisley Educational Services - Interactive Platform',
+  description: 'Explore GLS Ghisley Educational Services comprehensive tutoring and educational platform through an immersive, interactive experience.',
+  keywords: 'GLS, Ghisley, tutoring, education, learning, interactive, personalized learning, educational services',
+  authors: [{ name: 'GLS Ghisley Educational Services' }],
   openGraph: {
-    title: 'EduMentor Pro - Interactive Tutoring Platform',
+    title: 'GLS Ghisley Educational Services - Interactive Platform',
     description: 'Revolutionary tutoring platform with personalized learning paths and interactive experiences',
     type: 'website',
   },

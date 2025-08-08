@@ -1,7 +1,8 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { ChevronDown, Sparkles, Target, Users } from 'lucide-react'
+import { ChevronDown, Target, Users, BookOpen } from 'lucide-react'
+import Image from 'next/image'
 
 export default function HeroSection() {
   const [isVisible, setIsVisible] = useState(false)
@@ -13,10 +14,20 @@ export default function HeroSection() {
   return (
     <section className="min-h-screen flex flex-col justify-center items-center px-4 relative">
       <div className={`text-center max-w-4xl transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-        {/* Main title with gradient */}
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-[#00FFD1] to-[#FFB400] bg-clip-text text-transparent leading-tight">
-          EduMentor Pro
-        </h1>
+        {/* Logo */}
+        <div className="mb-8 relative group">
+          <div className="absolute inset-0 bg-gradient-to-r from-[#00FFD1]/20 to-[#FFB400]/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+          <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:border-[#00FFD1]/50 transition-all duration-300">
+            <Image
+              src="/images/gls-logo.png"
+              alt="GLS Ghisley Educational Services"
+              width={600}
+              height={200}
+              className="w-full h-auto max-w-2xl mx-auto filter brightness-110 contrast-110"
+              priority
+            />
+          </div>
+        </div>
         
         <p className="text-xl md:text-2xl text-[#B3B3B3] mb-8 leading-relaxed">
           Revolutionizing education through personalized tutoring,
@@ -30,7 +41,7 @@ export default function HeroSection() {
           {[
             { icon: Target, label: '95% Success Rate', value: '500+', color: '#00FFD1' },
             { icon: Users, label: 'Active Students', value: '200+', color: '#FFB400' },
-            { icon: Sparkles, label: 'Learning Hours', value: '1,000+', color: '#00FFD1' }
+            { icon: BookOpen, label: 'Learning Hours', value: '1,000+', color: '#00FFD1' }
           ].map((stat, index) => (
             <div 
               key={index}

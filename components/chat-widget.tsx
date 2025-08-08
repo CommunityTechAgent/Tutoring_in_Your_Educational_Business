@@ -2,12 +2,13 @@
 
 import { useState } from 'react'
 import { MessageCircle, Send, X, Bot, User } from 'lucide-react'
+import Image from 'next/image'
 
 export default function ChatWidget() {
   const [isOpen, setIsOpen] = useState(false)
   const [message, setMessage] = useState('')
   const [messages, setMessages] = useState([
-    { id: 1, text: "Hi! I'm your AI learning assistant. How can I help you today?", sender: 'bot' }
+    { id: 1, text: "Hi! I'm your GLS learning assistant. How can I help you today?", sender: 'bot' }
   ])
 
   const handleSend = () => {
@@ -35,7 +36,7 @@ export default function ChatWidget() {
         onClick={() => setIsOpen(true)}
         className={`
           fixed bottom-6 right-6 z-50 p-4 bg-gradient-to-r from-[#00FFD1] to-[#FFB400] 
-          rounded-full shadow-lg hover:scale-110 transition-all duration-300
+          rounded-full shadow-lg hover:scale-110 transition-all duration-300 animate-glow
           ${isOpen ? 'hidden' : 'block'}
         `}
       >
@@ -44,7 +45,7 @@ export default function ChatWidget() {
 
       {/* Chat Window */}
       {isOpen && (
-        <div className="fixed bottom-6 right-6 z-50 w-80 h-96 bg-[#1a1a1a] border border-white/20 rounded-2xl shadow-2xl animate-in slide-in-from-bottom-2 duration-300">
+        <div className="fixed bottom-6 right-6 z-50 w-80 h-96 bg-[#1a1a1a] border border-white/20 rounded-2xl shadow-2xl animate-slide-in-up">
           {/* Header */}
           <div className="flex items-center justify-between p-4 border-b border-white/10">
             <div className="flex items-center gap-3">
@@ -52,7 +53,7 @@ export default function ChatWidget() {
                 <Bot className="w-4 h-4 text-black" />
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-white">AI Tutor Assistant</h4>
+                <h4 className="text-sm font-semibold text-white">GLS AI Assistant</h4>
                 <p className="text-xs text-[#B3B3B3]">Online now</p>
               </div>
             </div>

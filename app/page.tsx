@@ -5,8 +5,8 @@ import ChatWidget from '@/components/chat-widget'
 import ParallaxBackground from '@/components/parallax-background'
 
 export const metadata: Metadata = {
-  title: 'EduMentor Pro - Interactive Tutoring Platform PRD',
-  description: 'Explore our comprehensive tutoring and educational services platform through an immersive, interactive experience.',
+  title: 'GLS Ghisley Educational Services - Interactive Platform PRD',
+  description: 'Explore GLS Ghisley Educational Services comprehensive tutoring and educational platform through an immersive, interactive experience.',
 }
 
 export default function Home() {
