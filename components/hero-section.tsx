@@ -16,8 +16,8 @@ export default function HeroSection() {
       <div className={`text-center max-w-4xl transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         {/* Logo */}
         <div className="mb-8 relative group">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#00FFD1]/20 to-[#FFB400]/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-          <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:border-[#00FFD1]/50 transition-all duration-300">
+          <div className="absolute inset-0 bg-gradient-to-r from-[#00FFD1]/20 to-[#FFB400]/20 rounded-2xl blur-xl opacity-100 animate-glow" />
+          <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-[#00FFD1]/50 hover:border-[#00FFD1]/70 transition-all duration-300">
             <Image
               src="/images/gls-logo.png"
               alt="GLS Ghisley Educational Services"
